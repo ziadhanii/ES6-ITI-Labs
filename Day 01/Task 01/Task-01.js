@@ -1,7 +1,8 @@
 // 1- Define an array of numbers (only let is allowed) 
 
-let arr = [10, 20, 5, 60, 80, 30, 45, 90, 15, 25];
-
+do {
+    var arr = prompt("Enter an array of numbers comma separated:").split(",").map(Number);
+} while (arr.some(isNaN));
 
 // Sort them ascending then descending (using array sort method and Arrow functions) 
 function sortArray(arr = [], sortDirection = "asc") {
