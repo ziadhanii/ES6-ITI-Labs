@@ -43,7 +43,7 @@ for (let i = 0; i < numberOfProperties; i++) {
     } else {
         do {
             value = prompt(`Enter text value for ${key}`);
-        } while (!value || value.trim() === "");
+        } while (!value || value.trim() === "" || isNaN(value));
     }
 
     project[key] = value;
